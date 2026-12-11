@@ -36,7 +36,7 @@ function drawContain(ctx, img, x, y, w, h) {
 export async function renderCard(data) {
   await ensureFonts();
   const [logo, photo] = await Promise.all([
-    loadImage(data.logoSrc || 'assets/logo.png'),
+    loadImage(data.logoSrc || 'logo.png'),
     data.photo ? loadImage(data.photo) : Promise.resolve(null)
   ]);
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
